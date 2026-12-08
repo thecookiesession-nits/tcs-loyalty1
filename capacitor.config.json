@@ -1,0 +1,13 @@
+{
+  "appId": "ph.thecookiesession.loyalty",
+  "appName": "TCS Loyalty",
+  "webDir": "www",
+  "backgroundColor": "#FFF6EA",
+  "server": {
+    "url": "https://thecookiesession.netlify.app",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#FFF6EA"
+  }
+}
