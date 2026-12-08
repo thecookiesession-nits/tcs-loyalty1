@@ -4,7 +4,7 @@
   "webDir": "www",
   "backgroundColor": "#FFF6EA",
   "server": {
-    "url": "https://thecookiesession.netlify.app",
+    "url": "https://thecookiesession-nits.github.io",
     "cleartext": false
   },
   "android": {
